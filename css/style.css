@@ -153,17 +153,17 @@ textarea:focus-visible {
 }
 
 .products-grid {
-	display: flex;
-	flex-wrap: wrap;
-	gap: var(--odstep-sredni);
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+	gap: var(--odstep-maly);
+	/* W Flexboksie karty w drugim wierszu mogły mieć inną szerokość niż karty w pierwszym. W Gridzie karty w drugim wierszu pozostają wyrównane do tych samych kolumn co karty w pierwszym. */
 }
 
 .product-card {
 	min-width: 0;
-	flex: 1 1 16rem;
 	padding: var(--odstep-sredni);
-	display: grid;
-	grid-template-rows: auto 1fr auto;
+	display: flex;
+	flex-direction: column;
 	gap: var(--odstep-maly);
 	border: 0.0625rem solid var(--kolor-obramowania);
 	border-radius: 0.375rem;
@@ -212,6 +212,7 @@ textarea:focus-visible {
 	align-items: center;
 	justify-content: space-between;
 	gap: var(--odstep-sredni);
+	margin-top: auto;
 	padding-top: var(--odstep-maly);
 	border-top: 0.0625rem solid var(--kolor-obramowania);
 }
@@ -359,6 +360,18 @@ textarea {
 	accent-color: var(--kolor-glowny);
 }
 
+.form-status {
+	margin: 0;
+	padding: var(--odstep-sredni);
+	border: 0.0625rem solid var(--kolor-glowny);
+	border-radius: 0.25rem;
+	background-color: var(--kolor-powierzchni);
+}
+
+.form-status[data-state="error"] {
+	border-color: var(--kolor-akcentu);
+}
+
 .form-submit {
 	justify-self: start;
 	min-height: 2.75rem;
@@ -418,10 +431,7 @@ textarea {
 	}
 }
 
+/* max-width: 300px;  karty w pierwszym  muszą podzielić szerokość między 3 elementy, więc są węższe,/* 
+bez /* max-width: 300px;  karty w drugim dzielą tę samą szerokość  między 2 elementy, są szersze. 
 
-
-
-
-
-
-
+ W przeciwieństwie do Flexboxa karty w drugim wierszu pozostają w tych samych kolumnach co karty w pierwszym wierszu. 

@@ -21,7 +21,7 @@
     <main class="site-main page-main">
         <section aria-labelledby="naglowek-kontaktu">
             <h2 class="section-title" id="naglowek-kontaktu">Napisz do nas</h2>
-            <form action="#" method="post">
+            <form data-local-save="wiadomosci">
                 <div class="form-field">
                     <label for="imie">Imię:</label>
                     <input type="text" id="imie" name="imie" autocomplete="name" required>
@@ -55,6 +55,7 @@
                 </div>
                 <label class="form-option"><input type="checkbox" id="zgoda" name="zgoda" value="tak" required> Zgadzam się na przetwarzanie moich danych osobowych.</label>
                 <button class="form-submit" type="submit">Wyślij</button>
+                <p class="form-status" data-form-status hidden></p>
             </form>
         </section>
     </main>
@@ -64,5 +65,6 @@
             <p><a href="img/index.html">Powrót do sklepu</a></p>
         </div>
     </footer>
+    <script src="js/formularze.js" defer></script>
 </body>
 </html>

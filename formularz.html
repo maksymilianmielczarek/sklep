@@ -19,7 +19,7 @@
     </header>
 
     <main class="site-main page-main">
-        <form action="skrypt.php" method="post">
+        <form data-local-save="zamowienia">
             <fieldset>
                 <legend>Dane osobowe</legend>
                 <div class="form-field">
@@ -37,10 +37,6 @@
                 <div class="form-field">
                     <label for="wiek">Wiek:</label>
                     <input type="number" id="wiek" name="wiek" min="18" max="100" placeholder="Wiek" required>
-                </div>
-                <div class="form-field">
-                    <label for="haslo">Hasło:</label>
-                    <input type="password" id="haslo" name="haslo" autocomplete="new-password" placeholder="Hasło" required>
                 </div>
             </fieldset>
 
@@ -80,6 +76,7 @@
             </fieldset>
 
             <button class="form-submit" type="submit">Wyślij</button>
+            <p class="form-status" data-form-status hidden></p>
         </form>
     </main>
 
@@ -88,6 +85,7 @@
             <p><a href="img/index.html">Powrót do sklepu</a></p>
         </div>
     </footer>
+    <script src="js/formularze.js" defer></script>
 </body>
 </html>
 

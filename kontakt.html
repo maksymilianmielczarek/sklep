@@ -4,17 +4,27 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Kontakt | Sklep z japuszkami</title>
+    <link rel="icon" type="image/jpeg" href="img/ikony/channels4_profile%20(1).jpg">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     <header class="site-header">
         <div class="site-header__inner">
             <h1>Kontakt</h1>
-            <nav class="site-nav" aria-label="Nawigacja główna">
-                <a href="img/index.html">Sklep</a>
-                <a href="formularz.html">Zamówienie</a>
-                <a href="kontakt.html" aria-current="page">Kontakt</a>
-            </nav>
+            <div class="site-header__actions">
+                <form class="site-search" role="search" action="img/index.html" method="get">
+                    <label class="visually-hidden" for="wyszukiwarka">Wyszukaj japuszko</label>
+                    <input id="wyszukiwarka" name="q" type="search" placeholder="Wyszukaj japuszko...">
+                    <button type="submit" aria-label="Szukaj">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-6-6"></path></svg>
+                    </button>
+                </form>
+                <nav class="site-nav" aria-label="Nawigacja główna">
+                    <a href="img/index.html">Sklep</a>
+                    <a href="formularz.html">Zamówienie</a>
+                    <a href="kontakt.html" aria-current="page">Kontakt</a>
+                </nav>
+            </div>
         </div>
     </header>
 

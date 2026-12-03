@@ -118,6 +118,65 @@ textarea:focus-visible {
 	flex-wrap: wrap;
 }
 
+.site-header__actions {
+	display: grid;
+	justify-items: end;
+	gap: var(--odstep-maly);
+	margin-left: auto;
+}
+
+.site-search {
+	display: grid;
+	grid-template-columns: minmax(10rem, 16rem) auto;
+	gap: var(--odstep-maly);
+	width: 100%;
+}
+
+.site-search input {
+	width: 100%;
+	min-height: 2.5rem;
+	padding: var(--odstep-maly) var(--odstep-sredni);
+}
+
+.site-search button {
+	width: 2.5rem;
+	height: 2.5rem;
+	padding: 0;
+	display: grid;
+	place-items: center;
+	border: 0.0625rem solid var(--kolor-akcentu);
+	border-radius: 0.25rem;
+	background-color: var(--kolor-akcentu);
+	color: var(--kolor-powierzchni);
+	font: inherit;
+	cursor: pointer;
+}
+
+.site-search button svg {
+	width: 1.125rem;
+	height: 1.125rem;
+	fill: none;
+	stroke: currentColor;
+	stroke-width: 2;
+}
+
+.site-search button:hover {
+	border-color: var(--kolor-akcentu-hover);
+	background-color: var(--kolor-akcentu-hover);
+}
+
+.visually-hidden {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	padding: 0;
+	margin: -1px;
+	overflow: hidden;
+	clip: rect(0, 0, 0, 0);
+	white-space: nowrap;
+	border: 0;
+}
+
 .site-nav a {
 	padding: var(--odstep-maly) var(--odstep-sredni);
 	border: 0.0625rem solid var(--kolor-obramowania);
@@ -265,6 +324,62 @@ main td {
 	color: var(--kolor-tekstu-drugorzednego);
 }
 
+.gallery-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+	gap: var(--odstep-sredni);
+}
+
+.gallery-card {
+	min-width: 0;
+	margin: 0;
+	padding: var(--odstep-sredni);
+	border: 0.0625rem solid var(--kolor-obramowania);
+	border-radius: 0.375rem;
+	background-color: var(--kolor-powierzchni);
+	box-shadow: 0 0.375rem 1rem var(--kolor-cienia);
+}
+
+.gallery-card img {
+	width: 100%;
+	aspect-ratio: 1;
+	object-fit: contain;
+	border-radius: 0.25rem;
+	background-color: var(--kolor-tla);
+}
+
+.gallery-card figcaption {
+	margin-top: var(--odstep-maly);
+	color: var(--kolor-tekstu-drugorzednego);
+	font-weight: 600;
+}
+
+.table-scroll {
+	overflow-x: auto;
+}
+
+.comparison-table {
+	width: 100%;
+	min-width: 40rem;
+	background-color: var(--kolor-powierzchni);
+}
+
+.comparison-table caption {
+	padding: var(--odstep-maly);
+	color: var(--kolor-tekstu-drugorzednego);
+	text-align: left;
+}
+
+.comparison-table thead {
+	background-color: var(--kolor-glowny);
+	color: var(--kolor-powierzchni);
+	text-align: left;
+}
+
+.comparison-table tbody th {
+	text-align: left;
+}
+
 .info-section {
 	padding-top: var(--odstep-duzy);
 	border-top: 0.0625rem solid var(--kolor-obramowania);
@@ -409,6 +524,15 @@ textarea {
 
 	.site-nav {
 		width: 100%;
+	}
+
+	.site-header__actions {
+		width: 100%;
+		justify-items: stretch;
+	}
+
+	.site-search {
+		grid-template-columns: 1fr auto;
 	}
 
 	.site-nav a {

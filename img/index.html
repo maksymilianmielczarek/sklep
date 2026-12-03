@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Poznaj czerwone, złote i świecące japuszka z lokalnej hodowli.">
     <title>Sklep z japuszkami</title>
+    <link rel="icon" type="image/jpeg" href="ikony/channels4_profile%20(1).jpg">
     <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
@@ -17,12 +18,21 @@
                 </div>
                 <p class="site-header__intro">Czerwone, złote i świecące japuszka od lokalnych hodowców.</p>
             </div>
-            <nav class="site-nav" aria-label="Nawigacja główna">
-                <a href="index.html" aria-current="page">Strona główna</a>
-                <a href="#produkty">Produkty</a>
-                <a href="../formularz.html">Formularz zamówienia</a>
-                <a href="../kontakt.html">Kontakt</a>
-            </nav>
+            <div class="site-header__actions">
+                <form class="site-search" role="search" action="index.html" method="get">
+                    <label class="visually-hidden" for="wyszukiwarka">Wyszukaj japuszko</label>
+                    <input id="wyszukiwarka" name="q" type="search" placeholder="Wyszukaj japuszko...">
+                    <button type="submit" aria-label="Szukaj">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-6-6"></path></svg>
+                    </button>
+                </form>
+                <nav class="site-nav" aria-label="Nawigacja główna">
+                    <a href="index.html" aria-current="page">Strona główna</a>
+                    <a href="#produkty">Produkty</a>
+                    <a href="../formularz.html">Formularz zamówienia</a>
+                    <a href="../kontakt.html">Kontakt</a>
+                </nav>
+            </div>
         </div>
     </header>
 
@@ -122,6 +132,61 @@
             </div>
         </section>
 
+        <section class="info-section" aria-labelledby="naglowek-galerii">
+            <h2 class="section-title" id="naglowek-galerii">Galeria japuszek</h2>
+            <div class="gallery-grid">
+                <figure class="gallery-card">
+                    <img src="produkty/Apple2.webp" alt="Czerwone pikselowe japuszko" width="200" height="200">
+                    <figcaption>Klasyczne czerwone japuszko</figcaption>
+                </figure>
+                <figure class="gallery-card">
+                    <img src="produkty/Złote_jabłko_JE2_BE2.png" alt="Złote pikselowe japuszko" width="200" height="200">
+                    <figcaption>Złote japuszko na wyjątkowe okazje</figcaption>
+                </figure>
+                <figure class="gallery-card">
+                    <img src="produkty/images%20(5).jpg" alt="Różowo-złote, świecące japuszko" width="200" height="200">
+                    <figcaption>Świecące japuszko dla fanów niezwykłych smaków</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="info-section" aria-labelledby="naglowek-porownania">
+            <h2 class="section-title" id="naglowek-porownania">Porównanie japuszek</h2>
+            <div class="table-scroll">
+                <table class="comparison-table">
+                    <caption>Porównanie trzech najpopularniejszych japuszek</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Cecha</th>
+                            <th scope="col">Czerwone japuszko</th>
+                            <th scope="col">Złote japuszko</th>
+                            <th scope="col">Świecące japuszko</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Cena</th>
+                            <td>9,99 zł</td>
+                            <td>29,99 zł</td>
+                            <td>49,99 zł</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Wyjątkowy efekt</th>
+                            <td>Zdrowie na cały tydzień</td>
+                            <td>Dwa dodatkowe życia i zdrowie na dwa i pół tygodnia</td>
+                            <td>Miesiąc bez chorowania i +1000 aury</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Dostawa</th>
+                            <td>Płatna przy zakupie samych czerwonych japuszek</td>
+                            <td>Darmowa</td>
+                            <td>Darmowa</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
         <section class="info-section" aria-labelledby="naglowek-dostawy">
             <h2 class="section-title" id="naglowek-dostawy">Dostawa</h2>
             <p>Dostawa jest darmowa przy zakupie złotego lub świecącego japuszka. Przy zakupie samych czerwonych japuszek wysyłka jest płatna. Każdą przesyłkę chronimy przed sówokotkiem.</p>
@@ -163,5 +228,6 @@
             <p><a href="japuszka.html">Więcej o japuszkach</a></p>
         </div>
     </footer>
+    <script src="../js/wyszukiwarka.js" defer></script>
 </body>
 </html>

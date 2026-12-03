@@ -164,9 +164,9 @@ main td {
 
 .products-grid {
 	display: grid;
+	/* W Flexboksie karty w drugim wierszu mogły być szersze od kart w pierwszym, bo dzieliły miejsce tylko między sobą. W Gridzie karty z drugiego wiersza trzymają się tych samych kolumn co karty z pierwszego. */
 	grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
 	gap: var(--odstep-maly);
-	/* W Flexboksie karty w drugim wierszu mogły mieć inną szerokość niż karty w pierwszym. W Gridzie karty w drugim wierszu pozostają wyrównane do tych samych kolumn co karty w pierwszym. */
 }
 
 .product-card {
@@ -440,8 +440,3 @@ textarea {
 		transform: none;
 	}
 }
-
-/* max-width: 300px;  karty w pierwszym  muszą podzielić szerokość między 3 elementy, więc są węższe,/* 
-bez /* max-width: 300px;  karty w drugim dzielą tę samą szerokość  między 2 elementy, są szersze. 
-
- W przeciwieństwie do Flexboxa karty w drugim wierszu pozostają w tych samych kolumnach co karty w pierwszym wierszu. 

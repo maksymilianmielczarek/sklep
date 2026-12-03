@@ -145,6 +145,16 @@ textarea:focus-visible {
 	max-width: 48rem;
 }
 
+main table {
+	border-collapse: collapse;
+}
+
+main th,
+main td {
+	border: 1px solid var(--kolor-obramowania);
+	padding: var(--odstep-maly);
+}
+
 .section-title {
 	margin: 0 0 var(--odstep-sredni);
 	padding-bottom: var(--odstep-maly);
